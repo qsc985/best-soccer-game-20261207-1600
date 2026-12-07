@@ -1,0 +1,5 @@
+node_modules/
+out/
+best-soccer-game-20261207-1600-kit/
+*.log
+.DS_Store
